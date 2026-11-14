@@ -11,6 +11,15 @@ artifacts:
   capabilities/amazon-ecs-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-ecs-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-ecs-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-ecs-capacity-providers-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-ecs-capacity-providers-api
@@ -77,6 +86,24 @@ artifacts:
   collections/amazon-ecs.postman_collection.json:
     method: derived
     evidence: openapi/amazon-ecs
+  compliance/amazon-ecs-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-ecs-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-ecs-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-license/amazon-ecs-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-ecs-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/amazon-ecs-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/amazon-ecs-attachment-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -221,6 +248,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-ecs-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -263,13 +293,70 @@ artifacts:
   json-schema/amazon-ecs-container-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-ecs-create-capacity-provider-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-capacity-provider-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-ecs-create-cluster-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-create-cluster-response-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-ecs-create-daemon-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-daemon-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-express-gateway-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-express-gateway-service-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-gateway-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-ecs-create-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-task-set-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-create-task-set-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-account-setting-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-account-setting-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-attributes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-attributes-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-capacity-provider-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-daemon-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-daemon-task-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-express-gateway-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-delete-task-set-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-deployment-configuration-schema.json:
@@ -279,6 +366,54 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-deployment-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-deregister-container-instance-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-capacity-providers-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-capacity-providers-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-clusters-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-clusters-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-container-instances-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-container-instances-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-daemon-task-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-express-gateway-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-service-deployments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-service-deployments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-services-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-task-sets-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-task-sets-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-describe-tasks-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-disassociate-gateway-from-cluster-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-ephemeral-storage-schema.json:
@@ -300,6 +435,69 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-linux-parameters-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-account-settings-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-account-settings-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-attributes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-attributes-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-clusters-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-clusters-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-container-instances-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-container-instances-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-daemon-deployments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-daemon-task-definitions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-daemon-task-definitions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-daemons-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-gateways-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-gateways-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-service-deployments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-service-deployments-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-services-by-namespace-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-services-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-services-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-task-definition-families-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-list-tasks-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-load-balancer-schema.json:
@@ -326,6 +524,33 @@ artifacts:
   json-schema/amazon-ecs-proxy-configuration-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-ecs-put-account-setting-default-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-put-account-setting-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-put-account-setting-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-put-attributes-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-put-attributes-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-put-cluster-capacity-providers-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-register-container-instance-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-register-daemon-task-definition-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-register-daemon-task-definition-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-ecs-register-task-definition-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -350,6 +575,21 @@ artifacts:
   json-schema/amazon-ecs-service-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-ecs-start-task-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-stop-service-deployment-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-stop-service-deployment-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-stop-task-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-submit-task-state-change-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-ecs-tag-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -363,6 +603,36 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-task-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-capacity-provider-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-cluster-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-daemon-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-daemon-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-express-gateway-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-express-gateway-service-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-gateway-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-gateway-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-ecs-update-task-set-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-ecs-volume-schema.json:
@@ -509,7 +779,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -578,10 +848,24 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-ecs-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-ecs-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-ecs-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-ecs-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-ecs-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
+  mcp/amazon-ecs-tool-crosswalk.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-ecs-account-setting-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -627,6 +911,12 @@ artifacts:
   openapi/amazon-ecs-tasks-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-ecs-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-ecs-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-ecs-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -666,6 +956,9 @@ artifacts:
   rules/amazon-ecs-jsonschema-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
+  rules/amazon-ecs-rules.yml:
+    method: generated
+    evidence: declared in the artifact
   rules/amazon-ecs-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
@@ -678,12 +971,43 @@ artifacts:
   security/amazon-ecs-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-ecs-deploy-service.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-ecs-troubleshoot-tasks.md:
+    method: generated
+    evidence: declared in the artifact
   sla/amazon-ecs-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/ecs-2014-11-13.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/ecs/service/2014-11-13/ecs-2014-11-13.json
+      (sha256 4d440c61f68a, fetched 2026-11-11T21:09:16+00:00)
+  terms/amazon-ecs-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-ecs-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-ecs-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-ecs-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-ecs-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-ecs-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-ecs-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-ecs-well-known.yml:
     method: unknown
     evidence: no authorship recorded
